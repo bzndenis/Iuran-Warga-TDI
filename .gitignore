@@ -16,3 +16,14 @@ application/logs/*
 !application/logs/index.html
 !application/logs/.htaccess
 /vendor/
+
+#codeigniter 4 (aplikasikas)
+aplikasikas/.env
+aplikasikas/writable/logs/*
+!aplikasikas/writable/logs/index.html
+aplikasikas/writable/session/*
+!aplikasikas/writable/session/index.html
+aplikasikas/writable/cache/*
+!aplikasikas/writable/cache/index.html
+.DS_Store
+Thumbs.db
